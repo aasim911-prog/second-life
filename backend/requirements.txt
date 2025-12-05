@@ -1,0 +1,12 @@
+google-adk
+dotenv
+openai
+aiosqlite
+fastapi
+uvicorn[standard]
+python-dotenv
+azure-search-documents
+aiohttp
+requests
+python-multipart
+google-api-python-client 
